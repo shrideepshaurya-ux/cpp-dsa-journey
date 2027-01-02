@@ -12,6 +12,5 @@ int main(){
     int n;
     cout<<"enter the value of number ";
     cin>>n;
-    int answer = power(n);
-    cout<<answer<<endl;
+    cout<<power(n)<<endl;
 }
